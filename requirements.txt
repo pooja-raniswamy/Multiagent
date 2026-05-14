@@ -1,0 +1,7 @@
+langgraph
+langchain
+langchain-anthropic
+langchain-core
+langgraph-supervisor
+pydantic
+python-dotenv
